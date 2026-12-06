@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فزارة · الكتالوج الرقمي</title>
+<meta name="description" content="Fazara — digital product catalog · فزارة — الكتالوج الرقمي للمنتجات">
+<meta name="theme-color" content="#04482C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo-192.png">
+<!-- FONTS: the two Google Fonts lines below give the best Arabic + English typography.
+     Google then sees each visitor's IP address when fonts load. To avoid that, delete both
+     lines and see docs/SETUP.md ("Self-hosting fonts"): the page still works with system fonts. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;800&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/" aria-label="Fazara">
+      <img src="assets/mark-tile-256.webp" width="40" height="40" alt="">
+      <span class="brand-name" id="brandName">FAZARA</span>
+    </a>
+    <form class="search" role="search" autocomplete="off">
+      <svg class="s-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20.5 20.5L16.2 16.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="">
+      <button id="qClear" class="s-clear" type="button" hidden><span aria-hidden="true">×</span></button>
+    </form>
+    <div class="langs" role="group" aria-labelledby="langLabel">
+      <span id="langLabel" class="sr"></span>
+      <button type="button" data-lang="ar" aria-pressed="true" lang="ar">AR</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+<main id="main"></main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="foot-mark" aria-hidden="true"></span>
+    <div>
+      <strong id="footBrand">FAZARA</strong>
+      <p id="footNote"></p>
+      <p id="footPrice" class="foot-small"></p>
+    </div>
+  </div>
+</footer>
+<script src="js/text.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
