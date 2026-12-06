@@ -2,7 +2,7 @@
    - catalog data: network first (always the newest published version), cached copy as fallback
    - product images: cache first (file names are content hashes, so they never go stale)
    - page shell: stale-while-revalidate */
-var VERSION = 'fz-a2d70b2b42';
+var VERSION = 'fz-348302014d';
 var IMG_CACHE = 'fz-images-v1';
 var SHELL = ['./', 'index.html', 'css/app.css', 'js/text.js', 'js/app.js', 'assets/mark-mask.png', 'assets/mark-tile-256.webp', 'assets/favicon.png'];
 var MAX_IMAGES = 900;

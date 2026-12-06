@@ -120,8 +120,9 @@ html[dir="rtl"] .sec-title::before { box-shadow: -4px 0 0 var(--green); }
 .card { display: flex; flex-direction: column; text-align: start; padding: 0; border: 1px solid var(--line); background: var(--paper); border-radius: var(--r); overflow: hidden; box-shadow: var(--shadow); min-width: 0; transition: transform .15s ease, border-color .15s ease; -webkit-tap-highlight-color: transparent; }
 .card:hover { border-color: var(--green-200); transform: translateY(-2px); }
 .card:active { transform: scale(.985); }
-.card-media { position: relative; aspect-ratio: 1 / 1; background: #fff; border-bottom: 1px solid var(--green-50); display: grid; place-items: center; padding: 10px; }
-.card-media img { width: 100%; height: 100%; object-fit: contain; }
+.card-media { position: relative; overflow: hidden; aspect-ratio: 1 / 1; width: 100%; contain: layout paint; background: #fff; border-bottom: 1px solid var(--green-50); display: grid; place-items: center; padding: 10px; }
+.card-media img { position: absolute; inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); max-width: none; object-fit: contain; display: block; }
+.card-media .ph { position: absolute; inset: 10px; width: auto; height: auto; }
 .ph { width: 100%; height: 100%; display: grid; place-items: center; background: linear-gradient(160deg, var(--green-50), var(--cream)); border-radius: 10px; }
 .ph-mark, .empty-mark, .foot-mark { display: block; background: var(--green); -webkit-mask: url(../assets/mark-mask.png) center / contain no-repeat; mask: url(../assets/mark-mask.png) center / contain no-repeat; }
 .ph-mark { width: 42%; aspect-ratio: 270 / 420; opacity: .16; }
@@ -140,8 +141,9 @@ html[lang="ar"] .unit { font-size: 12.5px; }
 .modal { position: fixed; inset: 0; z-index: 60; background: rgba(2, 30, 18, .72); display: grid; place-items: end center; padding: 0; animation: fade .15s ease; }
 .modal-card { position: relative; width: min(100%, 520px); max-height: 92vh; overflow: auto; background: #fff; border-radius: 22px 22px 0 0; animation: rise .2s ease; padding-bottom: env(safe-area-inset-bottom); }
 .modal-close { position: absolute; z-index: 2; inset-block-start: 10px; inset-inline-end: 10px; width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .92); color: var(--green); font-size: 28px; line-height: 1; box-shadow: var(--shadow); display: grid; place-items: center; padding-bottom: 3px; }
-.modal-media { aspect-ratio: 1 / 1; max-height: 56vh; width: 100%; background: #fff; display: grid; place-items: center; padding: 18px; border-bottom: 1px solid var(--line); }
-.modal-media img { width: 100%; height: 100%; object-fit: contain; }
+.modal-media { position: relative; overflow: hidden; aspect-ratio: 1 / 1; max-height: 56vh; width: 100%; background: #fff; display: grid; place-items: center; padding: 18px; border-bottom: 1px solid var(--line); }
+.modal-media img { position: absolute; inset: 18px; width: calc(100% - 36px); height: calc(100% - 36px); object-fit: contain; }
+.modal-media .ph { position: absolute; inset: 18px; width: auto; height: auto; }
 .modal-body { padding: 16px 20px 22px; display: flex; flex-direction: column; gap: 8px; }
 .modal-cat { align-self: flex-start; font-size: 13px; font-weight: 700; color: var(--green-500); background: var(--green-100); padding: 2px 12px; border-radius: 99px; }
 html[lang="ar"] .modal-cat { font-size: 14px; }
